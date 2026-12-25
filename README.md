@@ -14,7 +14,7 @@
  
  🌱 I’m currently learning **computer science and data engineering**
 
- 💬 Ask me about **artificial intelligence, natural language processing, and webscraping or anything about data science**
+ 💬 Ask me about **artificial intelligence for weather and climate, MCPs, agentic workflows or anything about AI**
 
  ⚡ Fun fact **I like working out and reading**
  
